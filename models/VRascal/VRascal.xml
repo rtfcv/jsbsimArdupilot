@@ -393,6 +393,7 @@
                     <sum>
                         <property>aero/qbar-psf</property>
                         <value>0.3375</value>
+                        <value>0.3375</value>
                     </sum>
                     <property>metrics/Sw-sqft</property>
                     <property>metrics/bw-ft</property>
@@ -430,10 +431,11 @@
                 </product>
             </function>
             <function name="aero/coefficient/Cmde">
-                <description>Pitch_moment_due_to_elevator</description>
+                <description>Fav: Pitch_moment_due_to_elevator</description>
                 <product>
                     <sum>
                         <property>aero/qbar-psf</property>
+                        <value>0.3375</value>
                         <value>0.3375</value>
                     </sum>
                     <property>metrics/Sw-sqft</property>
@@ -495,10 +497,11 @@
                 </product>
             </function>
             <function name="aero/coefficient/Cndr">
-                <description>Yaw_moment_due_to_rudder</description>
+                <description>Fav: Yaw_moment_due_to_rudder</description>
                 <product>
                     <sum>
                         <property>aero/qbar-psf</property>
+                        <value>0.3375</value>
                         <value>0.3375</value>
                     </sum>
                     <property>metrics/Sw-sqft</property>
